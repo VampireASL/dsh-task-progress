@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task progress window",
+    "description": "Shows running sessions, parallel background tasks, and download progress (percentage, speed, time remaining) in a standalone desktop window, updated live.",
+    "detail": "docs/DETAIL.md"
+  }
+}
