@@ -1,6 +1,12 @@
 # dsh-task-progress
 
+简体中文 | [English](README.en.md)
+
 DeepSeek Harness (DSH) 的任务进度浮窗插件：以**独立桌面窗口**实时显示正在运行的 Agent 会话、并行后台任务，以及下载任务进度。
+
+![任务进度浮窗设计预览](docs/preview.png)
+
+> 上图为设计预览（示意），实际界面以插件运行效果为准。
 
 - 独立浮窗（自己的 Electron 进程与系统窗口，可拖出 DSH 主窗口、置顶、记住位置与大小）
 - 实时（零轮询）：宿主聚合 `agent/status` 与 `ctx.jobs` 事件，经本机 `127.0.0.1` HTTP + SSE 推送到浮窗
